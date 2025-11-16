@@ -7,6 +7,18 @@ window.startChess = function(mode) {
     const winnerText = document.getElementById("winner-text");
     const replayBtn = document.getElementById("replay-btn");
     const menuBtn = document.getElementById("menu-btn");
+    const overlayReplayBtn = document.getElementById("overlay-replay-btn");
+    const overlayMenuBtn = document.getElementById("overlay-menu-btn");
+
+overlayReplayBtn.onclick = () => {
+    overlay.classList.remove("active");
+    boardDiv.style.opacity = 1;
+    startChess(mode);
+};
+
+overlayMenuBtn.onclick = () => {
+    window.location.href = "/menu";
+};
 
     let selected = null;
     let lastMovePlayer = null;
