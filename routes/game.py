@@ -33,6 +33,7 @@ def api_move():
     fen = data.get('fen')
     move = data.get('move')
     mode = data.get('mode', 'easy')
+    # dùng python-chess tạo bàn cờ
     board = chess.Board(fen)
 
     try:

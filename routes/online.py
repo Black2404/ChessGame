@@ -18,13 +18,14 @@ def online_menu():
         return redirect(url_for("auth.login"))
     return render_template("menu_online.html")
 
-# ------------------- TẠO / THAM GIA PHÒNG -------------------
+# ------------------- TẠO -------------------
 @online_bp.route("/create", methods=["POST"])
 def create_room():
     room_id = ''.join(random.choices(string.ascii_uppercase + string.digits, k=5))
     rooms[room_id] = {"board": chess.Board().fen(), "turn": "w", "players": [], "player_colors": {}}
     return jsonify(ok=True, room_id=room_id)
 
+# ------------------ THAM GIA PHÒNG -------------------
 @online_bp.route("/join", methods=["POST"])
 def join_room_api():
     room_id = request.form.get("room_id")

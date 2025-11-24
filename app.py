@@ -4,6 +4,8 @@ from routes.game import game_bp
 from routes.online import online_bp
 from routes.history import history_bp
 from socketio_instance import socketio  # import instance chung
+from dotenv import load_dotenv
+load_dotenv()
 
 app = Flask(__name__)
 app.secret_key = "secret123"

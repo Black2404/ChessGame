@@ -10,6 +10,7 @@ window.startChess = function(mode) {
     const overlayReplayBtn = document.getElementById("overlay-replay-btn");
     const overlayMenuBtn = document.getElementById("overlay-menu-btn");
 
+// thiết lập click cho mỗi ô
 overlayReplayBtn.onclick = () => {
     overlay.classList.remove("active");
     boardDiv.style.opacity = 1;
@@ -34,7 +35,7 @@ overlayMenuBtn.onclick = () => {
     // Nút menu
     menuBtn.onclick = () => { window.location.href = "/menu"; };
 
-    // Render bàn cờ
+    // phân tích FEN gửi vào tạo DOM grid 8x8 và đặt image cho quân cờ theo kí tự
     function render(fen) {
         boardDiv.innerHTML = "";
         const rows = fen.split(" ")[0].split("/");
@@ -62,7 +63,7 @@ overlayMenuBtn.onclick = () => {
         highlightMove(lastMoveAI, "#90ee90");     // AI green
     }
 
-    // Tạo ô cờ
+    // Thêm ảnh quân cờ trong images vào từng kí tự quân cờ ở render(fen)
     function createCell(row, file, pieceChar=null) {
         const cell = document.createElement("div");
         cell.className = "cell " + ((row+file)%2===0 ? "white":"black");

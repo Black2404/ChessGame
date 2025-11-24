@@ -1,0 +1,9 @@
+client_secret.json
+*.exe
+*.h5
+*.pkl
+*.joblib
+*.onnx
+__pycache__/
+*.log
+auth.py

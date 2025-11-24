@@ -165,3 +165,46 @@ th { background-color: #4CAF50; color:white; }
 /* Overlay khi game over (đã có trong style.css trước đó, giữ nguyên) */
 #overlay.active { display: flex; }
 
+/* Nút cố định */
+#action-buttons button {
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+#replay-btn {
+    background-color: #4CAF50;
+}
+
+#menu-btn {
+    background-color: #E53935;
+}
+
+/* Nút trong overlay */
+#overlay-replay-btn {
+    background-color: #4CAF50;
+    padding: 12px 24px;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+#overlay-menu-btn {
+    background-color: #E53935;
+    padding: 12px 24px;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* Hover cho đẹp hơn */
+button:hover {
+    opacity: 0.85;
+}
